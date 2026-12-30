@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Rows=160; Total Sales=933826; Total Cost=94116; Total Profit=839710; Margin=89.92%; Invalid Rows=0,"Computed total sales = 933826, total cost = 94116, total profit = 839710, Margin=89.92%  across , transaction count = 160, sum of units = 3349;",pass,"M1.png, M2.png, M3.png, M4.png, M5.png"
+T02,Missing or empty input,No missing unit_price values in clean output.,0 missing unit_price values in clean output,pass,Star Schema and Dax.pbix
+T03,Constraint violation,No invalid dates in clean output,0 invalid dates in clean output,pass,Star Schema and Dax.pbix
